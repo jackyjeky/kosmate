@@ -1,10 +1,10 @@
 # KosMate
 
-KosMate adalah prototipe website kebutuhan anak kos di Malang. Tampilan beranda, detail kos, pembayaran, dan percakapan mengikuti mockup bagian 2.4.3. Palet utamanya memakai hijau mint `#a8e6cf`.
+KosMate is a prototype website for boarding-house needs in Malang. The home, listing detail, payment, and chat screens follow the mockup in section 2.4.3. Main palette: mint green `#a8e6cf`.
 
-## Menjalankan proyek
+## Running the project
 
-Dari folder yang memuat README ini, jalankan perintah berikut lalu buka `http://localhost:8000` di browser. Di Windows, gunakan `python` bila `python3` tidak tersedia.
+From the folder containing this README, run the command below and open `http://localhost:8000` in your browser. On Windows, usenakan `python` bila `python3` tidak tersedia.
 
 ```sh
 python3 -m http.server 8000 --directory dist
